@@ -1,3 +1,6 @@
+console.log("================= 07 PAYROLL PROCESS ====================");
+console.log("");
+
 let employees = [
     { name: "John", salary: 50000, status: "Active" },
     { name: "David", salary: 60000, status: "Inactive" },

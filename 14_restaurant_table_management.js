@@ -1,3 +1,6 @@
+console.log("================= 14 RESTAURANT TABLE MANAGEMENT ====================");
+console.log("");
+
 let table = 1;
 
 let occupiedTable = 0;

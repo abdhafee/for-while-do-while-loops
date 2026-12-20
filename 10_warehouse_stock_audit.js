@@ -1,3 +1,6 @@
+console.log("================= 10 WAREHOUSE STOCK AUDIT ====================");
+console.log("");
+
 let products = 1;
 
 let lowStock = 0;

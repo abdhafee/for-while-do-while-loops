@@ -1,3 +1,6 @@
+console.log("================= 15 SERVER HEALTH MONITORING ====================");
+console.log("");
+
 let serverStatus = 'Online';
 let count = 1;
 

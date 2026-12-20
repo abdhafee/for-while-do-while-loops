@@ -1,3 +1,6 @@
+console.log("================= 17 EXAM RESULT PROCESSING ====================");
+console.log("");
+
 let student = Math.floor(Math.random() * 101);
 
 

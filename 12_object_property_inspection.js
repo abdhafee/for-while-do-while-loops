@@ -1,3 +1,6 @@
+console.log("================= 12 OBJECT PROPERTY INSPECTION ====================");
+console.log("");
+
 let user = [
     {
         id : 1,

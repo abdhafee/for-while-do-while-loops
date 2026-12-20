@@ -1,3 +1,6 @@
+console.log("================= 11 MONTHLY LOAN EMI REMINDER ====================");
+console.log("");
+
 let loanAmount = 500000;
 let monthlyEMI = 25000;
 

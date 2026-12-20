@@ -1,3 +1,6 @@
+console.log("================= 08 ONLINE ORDER TRACKING ====================");
+console.log("");
+
 let orderStatus = "Ordered";
 
 while (orderStatus !== "Delivered") {

@@ -1,3 +1,6 @@
+console.log("================= 16 E-COMMERCE DISCOUNT CALCULATOR ====================");
+console.log("");
+
 let shirtQty = 1;
 let price = 1500;
 

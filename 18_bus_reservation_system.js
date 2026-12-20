@@ -1,3 +1,6 @@
+console.log("================= 18 BUS RESERVATION SYSTEM ====================");
+console.log("");
+
 let totalSeats = 40;
 let bookedSeats = 0;
 let availableSeats = 40;

@@ -1,3 +1,6 @@
+console.log("================= 09 FILE UPLOAD VALIDATION ====================");
+console.log("");
+
 let file_size = 5;
 
 while(file_size <= 5) {
